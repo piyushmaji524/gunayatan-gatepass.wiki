@@ -1,92 +1,85 @@
-# Gunayatan Gatepass System Wiki
+# Welcome to the Gunayatan Gatepass System Wiki
 
-Welcome to the comprehensive documentation for the Gunayatan Gatepass System - a modern, secure, and efficient digital solution for managing material movement in industrial facilities.
+Welcome to the comprehensive documentation for the **Gunayatan Gatepass System** - a professional web-based application for managing material exit requests within organizations.
 
-## 🎯 Quick Start
+## 📚 Table of Contents
 
-### For New Users
+### 🚀 Getting Started
 - **[Installation Guide](Installation-Guide)** - Complete setup instructions
-- **[User Manual](User-Manual)** - How to use the system
-- **[FAQ](FAQ)** - Common questions and answers
+- **[Quick Start](Quick-Start)** - Get up and running in minutes
+- **[System Requirements](System-Requirements)** - Hardware and software prerequisites
+- **[Configuration](Configuration)** - Detailed configuration options
 
-### For Administrators  
-- **[Database Schema](Database-Schema)** - Complete database documentation
-- **[Security Features](Security-Features)** - Security implementation details
-- **[API Documentation](API-Documentation)** - Complete API reference
+### 👥 User Guides
+- **[User Manual](User-Manual)** - Guide for regular users
+- **[Admin Guide](Admin-Guide)** - Administrative functions and management
+- **[Security Guide](Security-Guide)** - Security personnel operations
 
-### For Developers
-- **[Hindi Translation System](Hindi-Translation-System)** - Multilingual support
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-
-## 🌟 System Overview
-
-The Gunayatan Gatepass System is a comprehensive digital solution that transforms traditional paper-based gatepass processes into a modern, secure, and efficient workflow.
-
-### Key Features
-- 🔐 **Multi-role authentication** (User, Admin, Security, Superadmin)
-- 🌐 **Bilingual support** (English & Hindi) for diverse workforces  
-- 📱 **Mobile-responsive** design for field operations
-- 🔔 **Real-time notifications** via email and push notifications
-- 📊 **Comprehensive reporting** and analytics
-- 🔒 **Enterprise-grade security** with audit trails
-- 📄 **PDF generation** with QR codes for verification
-
-### Technology Stack
-- **Backend:** PHP 7.4+ with MySQL 5.7+
-- **Frontend:** Bootstrap 5 with responsive design
-- **Security:** Role-based access control, encryption, audit logging
-- **Notifications:** Email (PHPMailer), Push notifications (Service Worker)
-- **Translation:** Google Translate API with smart caching
-
-## 📋 User Roles
-
-| Role | Primary Functions | Access Level |
-|------|------------------|--------------|
-| **User** | Create gatepasses, track status | Own gatepasses only |
-| **Admin** | Approve/decline gatepasses, manage users | Department level |
-| **Security** | Verify gatepasses at gates | Physical verification |
-| **Superadmin** | Full system control, settings | System-wide |
-
-## 🚀 Getting Started
-
-1. **Install the System**
-   - Follow the [Installation Guide](Installation-Guide)
-   - Configure your database and web server
-   - Set up email notifications
-
-2. **Initial Setup**
-   - Create your first admin user
-   - Configure system settings
-   - Set up user roles and permissions
-
-3. **User Training**
-   - Review the [User Manual](User-Manual)
-   - Understand the gatepass workflow
-   - Test the Hindi translation features
-
-## 📚 Documentation Sections
-
-### 📖 User Documentation
-- **[User Manual](User-Manual)** - Complete guide for end users
-- **[FAQ](FAQ)** - Frequently asked questions
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-
-### 🔧 Technical Documentation  
-- **[Installation Guide](Installation-Guide)** - Setup and deployment
+### 🛠️ Technical Documentation
+- **[API Documentation](API-Documentation)** - REST API endpoints and usage
 - **[Database Schema](Database-Schema)** - Complete database structure
-- **[API Documentation](API-Documentation)** - RESTful API reference
-- **[Security Features](Security-Features)** - Security implementation
+- **[Architecture Overview](Architecture-Overview)** - System design and components
+- **[Security Features](Security-Features)** - Security measures and best practices
 
 ### 🌐 Advanced Features
-- **[Hindi Translation System](Hindi-Translation-System)** - Multilingual support details
+- **[Hindi Translation System](Hindi-Translation-System)** - Multilingual support
+- **[Notification System](Notification-System)** - Real-time alerts and notifications
+- **[PDF Generation](PDF-Generation)** - Document creation and barcodes
+- **[Progressive Web App](Progressive-Web-App)** - PWA features and installation
 
-## 🤝 Support & Community
+### 🔧 Development
+- **[Developer Guide](Developer-Guide)** - Comprehensive development documentation
+- **[Contributing Guide](Contributing-Guide)** - How to contribute to the project
+- **[Development Setup](Development-Setup)** - Setting up development environment
+- **[Testing Guide](Testing-Guide)** - Running tests and quality assurance
+- **[Deployment Guide](Deployment-Guide)** - Production deployment strategies
 
-- **GitHub Repository:** [https://github.com/piyushmaji524/gunayatan-gatepass](https://github.com/piyushmaji524/gunayatan-gatepass)
-- **Issues & Bug Reports:** Use GitHub Issues for bug reports and feature requests
-- **Documentation:** This wiki contains comprehensive documentation
-- **License:** MIT License - free for commercial and personal use
+### 📖 References
+- **[About the Developer](About-the-Developer)** - Developer profile and project vision
+- **[FAQ](FAQ)** - Frequently asked questions
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[Changelog](Changelog)** - Version history and updates
+- **[License](License)** - MIT License details
+
+## 🌟 Key Features
+
+### Multi-Role System
+- **Users**: Create and manage gatepass requests
+- **Admins**: Approve/decline requests and manage users
+- **Security**: Verify gatepasses during material exit
+
+### Modern Technology Stack
+- **Backend**: PHP 7.4+ with MySQL 5.7+
+- **Frontend**: Bootstrap 5 with responsive design
+- **Features**: PWA support, real-time notifications, PDF generation
+
+### Professional Features
+- Hindi translation support for accessibility
+- Barcode generation for easy verification
+- Real-time notification system
+- Comprehensive audit trails
+- Role-based access control
+
+## 🚀 Quick Links
+
+- **[Live Demo](https://piyushmaji524.github.io/gunayatan-gatepass/)** - Professional portfolio page
+- **[GitHub Repository](https://github.com/piyushmaji524/gunayatan-gatepass)** - Source code
+- **[Latest Release](https://github.com/piyushmaji524/gunayatan-gatepass/releases)** - Download latest version
+- **[Issues](https://github.com/piyushmaji524/gunayatan-gatepass/issues)** - Bug reports and feature requests
+
+## 💡 Getting Help
+
+- 📖 Check the **[FAQ](FAQ)** for common questions
+- 🐛 Report bugs in **[Issues](https://github.com/piyushmaji524/gunayatan-gatepass/issues)**
+- 💬 Start a **[Discussion](https://github.com/piyushmaji524/gunayatan-gatepass/discussions)** for general questions
+- 📧 Contact the developer: **[Piyush Maji](mailto:contact@piyushmaji.dev)**
+
+## 🤝 Contributing
+
+We welcome contributions! Please read our **[Contributing Guide](Contributing-Guide)** to get started.
 
 ---
 
-*This wiki is continuously updated with new features and improvements. Last updated: January 2024*
+**Gunayatan Gatepass System** - Making material management efficient and accessible.
+
+*Last updated: January 2025*
