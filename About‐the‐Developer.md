@@ -307,7 +307,7 @@ const futureRoadmap = {
 
 ### Professional Profiles
 - **GitHub**: [@piyushmaji524](https://github.com/piyushmaji524)
-- **Email**: [contact@piyushmaji.dev](mailto:contact@piyushmaji.dev)
+- **Email**: [contact@piyushmaji.dev](mailto:piyush.maji@gunayatan.org)
 - **LinkedIn**: [Piyush Maji](https://linkedin.com/in/piyushmaji524)
 - **Portfolio**: [piyushmaji524.github.io/gunayatan-gatepass](https://piyushmaji524.github.io/gunayatan-gatepass/)
 
